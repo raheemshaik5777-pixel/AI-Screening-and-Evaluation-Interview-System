@@ -1,0 +1,1 @@
+The supplied yolov8n.pt.zip is the original YOLOv8n PyTorch checkpoint archive. If your local Ultralytics installation does not accept the .pt copy, extract/rename the original checkpoint using the same file produced by your training/download process.
